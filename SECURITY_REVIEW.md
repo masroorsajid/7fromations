@@ -1,6 +1,6 @@
 # Website review - 2026-11-13
 
-## Fixed
+## Fixed 
 
 - Critical: contact messages could be read anonymously. Added server-side HTTP Basic authentication, disabled unless a password of at least 16 characters is configured.
 - High: anonymous users could create services and create, edit or delete products. Protected private writes, rejected cross-site admin writes and added an admin request limit.
